@@ -1,6 +1,4 @@
 <resources>
-    <style name="Theme.CatalogoLivros" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorOnPrimary">@color/on_primary</item>
-    </style>
+    <!-- Tema só da janela; toda a interface é desenhada em Jetpack Compose -->
+    <style name="Theme.CatalogoLivros" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>
